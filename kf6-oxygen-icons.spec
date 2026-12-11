@@ -4,7 +4,7 @@
 
 Summary:	Oxygen icon theme
 Name:		kf6-oxygen-icons
-Version:	6.32.0
+Version:	6.33.0
 Release:	%{?git:0.%{git}.}1
 License:	GPL
 Group:		Graphical desktop/KDE
